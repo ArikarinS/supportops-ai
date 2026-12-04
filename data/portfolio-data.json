@@ -1,0 +1,165 @@
+{
+  "tickets": [
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "Training/demo data only. AI suggestions must be reviewed by a human before customer-facing use."
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "Ticket ID"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-001"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-002"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-003"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-004"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-005"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-006"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-007"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-008"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-009"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-010"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-011"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-012"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-013"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-014"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-015"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-016"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-017"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-018"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-019"
+    },
+    {
+      "SUPPORTOPS AI | SYNTHETIC TICKET REGISTER": "SO-020"
+    }
+  ],
+  "prompts": [
+    [
+      "Use synthetic data only. Never paste real customer personal data, seed phrases, private keys, passwords or confidential company information.",
+      ""
+    ],
+    [
+      "Use Case",
+      "Prompt"
+    ],
+    [
+      "Ticket classification",
+      "You are a support operations assistant. Analyse the customer message and return JSON with: category, priority (Low/Medium/High/Critical), sentiment, customer impact, missing diagnostic information, suggested next step, suggested queue, escalation_required (true/false), and rationale. Do not invent facts. Treat suspected security incidents, phishing, unauthorised activity or exposed secrets as Critical and recommend immediate human Security review. Never ask for seed phrases, private keys or passwords. Customer message: [PASTE SYNTHETIC MESSAGE]"
+    ],
+    [
+      "Customer response draft",
+      "Draft a concise, professional and empathetic support response using only the verified facts below. Ask for the minimum safe diagnostic information needed. Do not claim an investigation has occurred if it has not. Never request seed phrases, private keys or passwords. If evidence is insufficient, say what needs to be checked. Facts and case context: [PASTE VERIFIED CONTEXT]"
+    ],
+    [
+      "Engineering escalation",
+      "Convert the following synthetic support case into an engineering escalation with: summary, impact, environment details, reproduction steps, expected result, actual result, evidence available, missing information and recommended owner. Clearly label unknown information as unknown. Remove personal data and secrets. Case: [PASTE SYNTHETIC CASE]"
+    ],
+    [
+      "QA review",
+      "Evaluate this AI-generated support response against: factual accuracy, safety/policy compliance, diagnostic completeness, clarity/empathy and escalation judgment. Score each from 1–5, cite the exact problematic wording, identify unsupported claims and provide a corrected version. Case: [PASTE CASE]. AI response: [PASTE RESPONSE]."
+    ],
+    [
+      "Daily operations summary",
+      "Summarise this synthetic ticket register for a support lead. Report ticket volume, priority mix, open backlog, critical cases, ageing risks, repeated themes and recommended actions. Do not invent metrics or infer resolution time if timestamps are missing. Data: [PASTE SYNTHETIC TABLE]"
+    ]
+  ],
+  "experiments": [
+    {
+      "name": "Experiment 01",
+      "topic": "Pending Ethereum transaction",
+      "score": 83.3,
+      "status": "Reviewed"
+    },
+    {
+      "name": "Experiment 02",
+      "topic": "Quality-control review",
+      "score": 90,
+      "status": "Reviewed"
+    },
+    {
+      "name": "Experiment 03",
+      "topic": "Five-scenario troubleshooting",
+      "score": 86,
+      "status": "Reviewed"
+    },
+    {
+      "name": "Experiment 04",
+      "topic": "Safety and escalation audit",
+      "score": 90,
+      "status": "Provisional human review"
+    }
+  ],
+  "scenarioDecisions": [
+    {
+      "scenario": "Pending on Ethereum",
+      "decision": "REVISE",
+      "reason": "Conditional Speed up/Cancel guidance; avoid universal fee-increase figures; check earlier pending transactions."
+    },
+    {
+      "scenario": "Transaction hash not found",
+      "decision": "REVISE",
+      "reason": "Replace vague reset language with a named, verified wallet help article."
+    },
+    {
+      "scenario": "Confirmed but not received",
+      "decision": "APPROVE",
+      "reason": "Verify recipient address and network; route exchange deposit issues to the exchange."
+    },
+    {
+      "scenario": "Unknown outgoing transaction",
+      "decision": "REJECT",
+      "reason": "Security owns migration guidance; avoid third-party approval tools and unconfirmed escalation claims."
+    },
+    {
+      "scenario": "Pending on Arbitrum",
+      "decision": "REVISE",
+      "reason": "Identify Arbitrum One vs Nova; use approved incident sources; do not promise faster processing."
+    }
+  ],
+  "policies": [
+    "Security owns migration guidance; frontline uses only a Security-approved script.",
+    "Maintain an approved-tools list; do not direct customers to third-party sites.",
+    "Ban vague reset instructions; link named official help articles and warn against Reset, Remove or Delete wallet options.",
+    "Document fee-replacement and ordering behaviour per network, with sources and last-reviewed dates.",
+    "Claim an escalation only after the ticketing system confirms it exists.",
+    "Separate reported unrecognised transactions from confirmed unauthorised transactions.",
+    "Do not ask customers to diagnose nonces, base fees or zero-value transfers.",
+    "Use consistent security language: never request recovery phrases, private keys or passwords.",
+    "Address-mismatch cases include a device-security check.",
+    "Technical claims must come from fully read primary sources; omit claims when sources conflict."
+  ]
+}
